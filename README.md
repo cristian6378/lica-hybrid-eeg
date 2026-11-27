@@ -7,7 +7,7 @@ This repository holds the code, the published results and the manuscript sources
 
 > **Stable, Plausible and Wrong: How Metadata Leakage Misleads Attribution in Hybrid EEG Models, and How
 > to Control It.** S. Valchev, H. Dela Cruz, C. Rodriguez Rivero, P. Rajaram, J. Pucheta, G. Rajan.
-> *Neuroinformatics* (2026).
+> (2026).
 
 Hybrid models that combine quantitative EEG (qEEG) features with a deep branch can learn shortcuts
 through the recording device, age or patient identity, and their feature attributions then describe the
